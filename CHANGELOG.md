@@ -1,1 +1,2 @@
 - 2023-10-24: Add type hints
+- 2023-10-22: Fix typo in docstring
