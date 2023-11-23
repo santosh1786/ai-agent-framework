@@ -1,3 +1,4 @@
 - 2023-10-24: Add type hints
 - 2023-10-22: Fix typo in docstring
 - 2023-11-04: Clean up unused imports
+- 2023-11-23: Minor code style improvements
